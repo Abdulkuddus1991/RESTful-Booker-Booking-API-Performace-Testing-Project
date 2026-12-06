@@ -1,4 +1,4 @@
-## Restful Booker API Performance Testing
+## RESTful-Booker-Booking-API-Performace-Testing-Project
 ## About this project
 Performance testing project using Apache JMeter on the Restful Booker API. Includes Load, Stress, and Endurance (Soak) testing to evaluate responsiveness, scalability, and stability under different traffic conditions.
 ## Objectives
